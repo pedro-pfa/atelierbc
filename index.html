@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-AO">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Início | Atelier BC</title>
+  <meta name="description" content="Atelier BC — moda feita à medida, uniformes e elegância em Zango 4, Luanda.">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/component.css">
+</head>
+<body>
+  <header id="site-header"></header>
+
+  <section class="hero">
+    <div class="container hero-content">
+      <div class="hero-text">
+        <span class="hero-eyebrow">✦ Corte &amp; Costura · Zango 4, Luanda</span>
+        <h1 data-nome></h1>
+        <p data-slogan></p>
+        <div class="hero-actions">
+          <a class="btn" href="produtos.html">Ver produtos</a>
+          <a class="btn btn-green" href="https://wa.me/244957313904?text=Ol%C3%A1%2C%20gostaria%20de%20fazer%20uma%20encomenda%20no%20Atelier%20BC." target="_blank" rel="noopener">Encomendar pelo WhatsApp</a>
+        </div>
+        <div class="hero-badges">
+          <span>✓ Feito à medida</span>
+          <span>✓ Uniformes &amp; Fardas</span>
+          <span>✓ Vestidos de Gala &amp; Noiva</span>
+        </div>
+      </div>
+
+      <div class="hero-carousel">
+        <div class="hero-card" id="hero-card">
+          <img class="slide active" src="assets/imagem3.jpg" alt="Vestido de Festa/Gala Lilás" loading="lazy">
+          <img class="slide" src="assets/imagem5.jpg" alt="Blazer/Terno Bordado" loading="lazy">
+          <img class="slide" src="assets/imagem7.jpg" alt="Farda de Chef Personalizada" loading="lazy">
+          <img class="slide" src="assets/imagem10.jpg" alt="Vestido de Noiva" loading="lazy">
+          <img class="slide" src="assets/imagem4.jpg" alt="Conjunto Social Masculino" loading="lazy">
+          <button class="hero-nav prev" id="hero-prev" aria-label="Anterior">‹</button>
+          <button class="hero-nav next" id="hero-next" aria-label="Seguinte">›</button>
+        </div>
+        <div class="hero-dots" id="hero-dots"></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <h2>Destaques</h2>
+      <p class="sub">Algumas das nossas peças mais pedidas.</p>
+      <div id="produtos-grid" class="grid" data-limite="4"></div>
+    </div>
+  </section>
+
+  <footer id="site-footer"></footer>
+  <script src="js/config.js"></script>
+  <script src="js/produtos.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

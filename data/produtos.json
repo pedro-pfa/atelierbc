@@ -1,0 +1,98 @@
+[
+  {
+    "id": 1,
+    "nome": "Farda Hospitalar (Verde)",
+    "categoria": "Uniformes",
+    "preco": 12000,
+    "imagem": "assets/imagem9.jpg",
+    "descricao": "Farda hospitalar em tecido leve, corte V, com bolsos frontais. Personalizável com logotipo."
+  },
+  {
+    "id": 2,
+    "nome": "Farda Hospitalar (Azul)",
+    "categoria": "Uniformes",
+    "preco": 12000,
+    "imagem": "assets/imagem8.jpg",
+    "descricao": "Farda hospitalar azul com detalhe branco no decote, ideal para clínicas e hospitais."
+  },
+  {
+    "id": 3,
+    "nome": "Vestido de Festa/Gala Lilás",
+    "categoria": "Vestidos",
+    "preco": 45000,
+    "imagem": "assets/imagem1.jpg",
+    "descricao": "Vestido de gala em tule lilás com brilho, corpete bordado e saia rodada. Feito à medida."
+  },
+  {
+    "id": 4,
+    "nome": "Conjunto Social Masculino",
+    "categoria": "Moda Masculina",
+    "preco": 35000,
+    "imagem": "assets/imagem2.jpg",
+    "descricao": "Conjunto de camisa e calça em tom salmão, corte ajustado para eventos e cerimónias."
+  },
+  {
+    "id": 5,
+    "nome": "Conjunto Social Masculino",
+    "categoria": "Moda Masculina",
+    "preco": 55000,
+    "imagem": "assets/imagem3.jpg",
+    "descricao": "Fato preto com bordados dourados no peito e gola, botões metálicos. Elegância para ocasiões especiais."
+  },
+  {
+    "id": 6,
+    "nome": "Bata/Capa Personalizada",
+    "categoria": "Uniformes",
+    "preco": 20000,
+    "imagem": "assets/imagem10.jpg",
+    "descricao": "Bata ou capa preta com patches personalizados (logotipos, nomes, símbolos). Ideal para profissões e eventos."
+  },
+  {
+    "id": 11,
+    "nome": "Beca Personalizada",
+    "categoria": "Uniformes",
+    "preco": 20000,
+    "imagem": "assets/imagem4.jpg",
+    "descricao": "Beca preta com patches personalizados (logotipos, nomes, símbolos)."
+  },
+  {
+    "id": 7,
+    "nome": "Farda de Chef Personalizada",
+    "categoria": "Uniformes",
+    "preco": 18000,
+    "imagem": "assets/imagem5.jpg",
+    "descricao": "Dólmã de chef branco com detalhes vermelhos e logotipo bordado. Inclui personalização do nome."
+  },
+  {
+    "id": 8,
+    "nome": "Colete Refletor de Segurança",
+    "categoria": "Uniformes",
+    "preco": 8500,
+    "imagem": "assets/imagem6.jpg",
+    "descricao": "Colete refletor azul-escuro com faixas de alta visibilidade. Para obras, trânsito e segurança."
+  },
+  {
+    "id": 9,
+    "nome": "Farda Escolar",
+    "categoria": "Fardas Escolares",
+    "preco": 9000,
+    "imagem": "assets/imagem10.jpg",
+    "descricao": "Farda escolar completa, resistente e confortável. Personalizável com o emblema da escola."
+  },
+  {
+    "id": 10,
+    "nome": "Vestido de Noiva",
+    "categoria": "Vestidos de Noiva",
+    "preco": 120000,
+    "imagem": "assets/imagem1.jpg",
+    "descricao": "Vestido de noiva feito sob medida, com acabamentos de alta costura e provas incluídas."
+  },
+  {
+    "id": 11,
+    "nome": "Camisa Personalizada",
+    "categoria": "Camisas Personalizadas",
+    "preco": 15000,
+    "imagem": "assets/imagem3.jpg",
+    "descricao": "Camisa personalizada com tecido à escolha, bordado ou estampa. Para empresas, eventos ou uso pessoal."
+  }
+]

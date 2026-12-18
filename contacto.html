@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-AO">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Contacto | Atelier BC</title>
+  <meta name="description" content="Contacte o Atelier BC / BC by Bernardo Capoco em Zango 4, Luanda. WhatsApp, telefone, email e localização.">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/component.css">
+</head>
+<body>
+  <header id="site-header"></header>
+
+  <div class="page-title"><h1>Contacto</h1></div>
+
+  <section>
+    <div class="container two-col">
+      <div class="contact-info">
+        <h2>Fala connosco</h2>
+        <ul class="contact-list">
+          <li><span class="ci-icon" data-icon="pin"></span> <span data-endereco></span></li>
+          <li><span class="ci-icon" data-icon="phone"></span> <a href="tel:+244923367676"><span data-telefone></span></a> <small>(chamadas)</small></li>
+          <li><span class="ci-icon" data-icon="wa"></span> <a href="https://wa.me/244957313904" target="_blank" rel="noopener"><span data-whatsapp></span></a> <small>(WhatsApp / encomendas)</small></li>
+          <li><span class="ci-icon" data-icon="mail"></span> <a href="mailto:contacto@atelierbc.ao"><span data-email></span></a></li>
+          <li><span class="ci-icon" data-icon="clock"></span> <span data-horario></span></li>
+        </ul>
+      </div>
+
+      <form id="form-contacto" class="form">
+        <input name="nome" placeholder="O teu nome" required>
+        <input name="telefone" placeholder="Telefone / WhatsApp" required>
+        <select name="assunto" required>
+          <option value="">Assunto</option>
+          <option>Encomenda de roupa</option>
+          <option>Uniformes / Fardas</option>
+          <option>Vestido de noiva / festa</option>
+          <option>Orçamento</option>
+          <option>Outro assunto</option>
+        </select>
+        <textarea name="mensagem" rows="4" placeholder="Mensagem" required></textarea>
+        <button class="btn btn-wa" type="submit">Enviar por WhatsApp</button>
+      </form>
+    </div>
+
+    <div class="container">
+      <div class="map-wrap">
+        <iframe
+          src="https://www.google.com/maps?q=Zango+4,+Luanda,+Angola&output=embed"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          title="Localização Atelier BC — Zango 4, Luanda"
+          allowfullscreen>
+        </iframe>
+      </div>
+    </div>
+  </section>
+
+  <footer id="site-footer"></footer>
+  <script src="js/config.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
